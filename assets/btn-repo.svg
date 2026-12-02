@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="158" height="34" viewBox="0 0 158 34" role="img" aria-label="Ver repositório">
+  <rect x="0.75" y="0.75" width="156.5" height="32.5" rx="9" fill="#171024" stroke="#32105C" stroke-width="1.2"/>
+  <path d="M18 12.2 L14 17 L18 21.8 M24 12.2 L28 17 L24 21.8 M22.2 11 L19.8 23" fill="none" stroke="#A855F7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="38" y="21.5" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Ver repositório</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="112" viewBox="0 0 900 112" role="img" aria-label="Áreas de atuação em desenvolvimento de software">
+  <defs>
+    <linearGradient id="domBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#130C20"/>
+      <stop offset="50%" stop-color="#100B18"/>
+      <stop offset="100%" stop-color="#130C20"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="898.5" height="110.5" rx="14" fill="url(#domBg)" stroke="#32105C" stroke-width="1.5"/>
+  <g transform="translate(22, 26)">
+    <rect x="0" y="0" width="30" height="30" rx="8" fill="#1A102B" stroke="#32105C" stroke-width="1"/>
+    <g transform="translate(3, 3)">
+      <path d="M 4 5 H 20 V 17 H 4 Z M 4 9 H 20" fill="none" stroke="#A855F7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="0" y="48" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Aplicações Web</text>
+    <text x="0" y="65" fill="#C69AFF" fill-opacity="0.86" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="11">Interfaces modernas, SPA &amp; SSR</text>
+  </g>
+  <line x1="225" y1="22" x2="225" y2="90" stroke="#32105C" stroke-width="1"/>
+  <g transform="translate(247, 26)">
+    <rect x="0" y="0" width="30" height="30" rx="8" fill="#1A102B" stroke="#32105C" stroke-width="1"/>
+    <g transform="translate(3, 3)">
+      <path d="M 6 8 L 2 12 L 6 16 M 18 8 L 22 12 L 18 16 M 14 6 L 10 18" fill="none" stroke="#A855F7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="0" y="48" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">APIs &amp; Domínio</text>
+    <text x="0" y="65" fill="#C69AFF" fill-opacity="0.86" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="11">REST, segurança &amp; arquitetura</text>
+  </g>
+  <line x1="450" y1="22" x2="450" y2="90" stroke="#32105C" stroke-width="1"/>
+  <g transform="translate(472, 26)">
+    <rect x="0" y="0" width="30" height="30" rx="8" fill="#1A102B" stroke="#32105C" stroke-width="1"/>
+    <g transform="translate(3, 3)">
+      <path d="M 5 7 C 5 4.8 19 4.8 19 7 C 19 9.2 5 9.2 5 7 Z M 5 7 V 17 C 5 19.2 19 19.2 19 17 V 7 M 5 12 C 5 14.2 19 14.2 19 12" fill="none" stroke="#A855F7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="0" y="48" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Bancos de Dados</text>
+    <text x="0" y="65" fill="#C69AFF" fill-opacity="0.86" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="11">Modelagem SQL &amp; migrações</text>
+  </g>
+  <line x1="675" y1="22" x2="675" y2="90" stroke="#32105C" stroke-width="1"/>
+  <g transform="translate(697, 26)">
+    <rect x="0" y="0" width="30" height="30" rx="8" fill="#1A102B" stroke="#32105C" stroke-width="1"/>
+    <g transform="translate(3, 3)">
+      <path d="M 12 3 L 20 7.5 V 16.5 L 12 21 L 4 16.5 V 7.5 Z M 9 12 L 11.2 14.2 L 15.5 9.8" fill="none" stroke="#A855F7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="0" y="48" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Qualidade &amp; Entrega</text>
+    <text x="0" y="65" fill="#C69AFF" fill-opacity="0.86" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="11">Testes, Docker &amp; nuvem</text>
+  </g>
+</svg>

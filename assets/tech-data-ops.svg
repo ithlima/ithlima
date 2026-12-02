@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="268" viewBox="0 0 440 268" role="img" aria-label="Tecnologias de Bancos de Dados, DevOps e Qualidade">
+  <defs>
+    <linearGradient id="t2Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140D20"/>
+      <stop offset="100%" stop-color="#100B18"/>
+    </linearGradient>
+    <linearGradient id="t2Top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#32105C" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#32105C" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="438.5" height="266.5" rx="16" fill="url(#t2Bg)" stroke="#32105C" stroke-width="1.5"/>
+  <line x1="24" y1="1.2" x2="416" y2="1.2" stroke="url(#t2Top)" stroke-width="1.5"/>
+
+  <text x="22" y="30" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Dados, Testes &amp; Infraestrutura</text>
+  <text x="418" y="30" text-anchor="end" fill="#C69AFF" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10.5">02 · PLATAFORMA</text>
+
+  <text x="22" y="57" fill="#C69AFF" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10.5" font-weight="600">BANCOS DE DADOS &amp; PERSISTÊNCIA</text>
+  <rect x="22" y="70" width="66" height="24" rx="7" fill="#171024" stroke="#32105C" stroke-width="1"/>
+  <circle cx="34" cy="82" r="3.2" fill="#A855F7"/>
+  <text x="43" y="86" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">MySQL</text>
+  <rect x="96" y="70" width="80" height="24" rx="7" fill="#171024" stroke="#32105C" stroke-width="1"/>
+  <circle cx="108" cy="82" r="3.2" fill="#8B35E8"/>
+  <text x="117" y="86" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">MariaDB</text>
+  <rect x="184" y="70" width="56" height="24" rx="7" fill="#171024" stroke="#32105C" stroke-width="1"/>
+  <circle cx="196" cy="82" r="3.2" fill="#C69AFF"/>
+  <text x="205" y="86" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">SQL</text>
+  <rect x="248" y="70" width="138" height="24" rx="7" fill="#171024" stroke="#32105C" stroke-width="1"/>
+  <circle cx="260" cy="82" r="3.2" fill="#A855F7"/>
+  <text x="269" y="86" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">JPA / Hibernate</text>
+  <rect x="22" y="102" width="73" height="24" rx="7" fill="#171024" stroke="#32105C" stroke-width="1"/>
+  <circle cx="34" cy="114" r="3.2" fill="#8B35E8"/>
+  <text x="43" y="118" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">Flyway</text>
+
+  <line x1="22" y1="146" x2="418" y2="146" stroke="#32105C" stroke-width="1"/>
+  <text x="22" y="164" fill="#C69AFF" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10.5" font-weight="600">DEVOPS, TESTES &amp; FERRAMENTAS</text>
+  <rect x="22" y="176" width="73" height="24" rx="7" fill="#171024" stroke="#32105C" stroke-width="1"/>
+  <circle cx="34" cy="188" r="3.2" fill="#8B35E8"/>
+  <text x="43" y="192" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">Docker</text>
+  <rect x="103" y="176" width="116" height="24" rx="7" fill="#171024" stroke="#32105C" stroke-width="1"/>
+  <circle cx="115" cy="188" r="3.2" fill="#A855F7"/>
+  <text x="124" y="192" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">Git &amp; GitHub</text>
+  <rect x="227" y="176" width="80" height="24" rx="7" fill="#171024" stroke="#32105C" stroke-width="1"/>
+  <circle cx="239" cy="188" r="3.2" fill="#C69AFF"/>
+  <text x="248" y="192" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">JUnit 5</text>
+  <rect x="22" y="208" width="138" height="24" rx="7" fill="#171024" stroke="#32105C" stroke-width="1"/>
+  <circle cx="34" cy="220" r="3.2" fill="#A855F7"/>
+  <text x="43" y="224" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">Robot Framework</text>
+  <rect x="168" y="208" width="66" height="24" rx="7" fill="#171024" stroke="#32105C" stroke-width="1"/>
+  <circle cx="180" cy="220" r="3.2" fill="#8B35E8"/>
+  <text x="189" y="224" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">Maven</text>
+</svg>
