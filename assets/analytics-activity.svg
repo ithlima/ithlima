@@ -23,7 +23,7 @@
 
   <!-- KPI Cards -->
   <rect x="22" y="46" width="126" height="48" rx="10" fill="#171024" stroke="#32105C" stroke-width="1"/>
-  <text x="34" y="69" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">141</text>
+  <text x="34" y="69" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">142</text>
   <text x="34" y="84" fill="#C69AFF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="10.5">Contribuições (12m)</text>
 
   <rect x="157" y="46" width="126" height="48" rx="10" fill="#171024" stroke="#32105C" stroke-width="1"/>
@@ -42,12 +42,12 @@
   <g>
     <rect x="38" y="112" width="11" height="11" rx="2.5" fill="#191126"><title>2026-06-07 · nível 0</title></rect>
     <rect x="38" y="126" width="11" height="11" rx="2.5" fill="#191126"><title>2026-06-08 · nível 0</title></rect>
-    <rect x="38" y="140" width="11" height="11" rx="2.5" fill="#6D28D9"><title>2026-06-09 · nível 2</title></rect>
+    <rect x="38" y="140" width="11" height="11" rx="2.5" fill="#C69AFF" stroke="#A855F7" stroke-opacity="0.45" stroke-width="0.6"><title>2026-06-09 · nível 4</title></rect>
     <rect x="38" y="154" width="11" height="11" rx="2.5" fill="#191126"><title>2026-06-10 · nível 0</title></rect>
     <rect x="38" y="168" width="11" height="11" rx="2.5" fill="#191126"><title>2026-06-11 · nível 0</title></rect>
     <rect x="38" y="182" width="11" height="11" rx="2.5" fill="#191126"><title>2026-06-12 · nível 0</title></rect>
     <rect x="38" y="196" width="11" height="11" rx="2.5" fill="#191126"><title>2026-06-13 · nível 0</title></rect>
-    <rect x="52" y="112" width="11" height="11" rx="2.5" fill="#32105C"><title>2026-06-14 · nível 1</title></rect>
+    <rect x="52" y="112" width="11" height="11" rx="2.5" fill="#6D28D9"><title>2026-06-14 · nível 2</title></rect>
     <rect x="52" y="126" width="11" height="11" rx="2.5" fill="#191126"><title>2026-06-15 · nível 0</title></rect>
     <rect x="52" y="140" width="11" height="11" rx="2.5" fill="#191126"><title>2026-06-16 · nível 0</title></rect>
     <rect x="52" y="154" width="11" height="11" rx="2.5" fill="#191126"><title>2026-06-17 · nível 0</title></rect>
@@ -76,7 +76,7 @@
     <rect x="94" y="182" width="11" height="11" rx="2.5" fill="#191126"><title>2026-07-10 · nível 0</title></rect>
     <rect x="94" y="196" width="11" height="11" rx="2.5" fill="#191126"><title>2026-07-11 · nível 0</title></rect>
     <rect x="108" y="112" width="11" height="11" rx="2.5" fill="#191126"><title>2026-07-12 · nível 0</title></rect>
-    <rect x="108" y="126" width="11" height="11" rx="2.5" fill="#32105C"><title>2026-07-13 · nível 1</title></rect>
+    <rect x="108" y="126" width="11" height="11" rx="2.5" fill="#6D28D9"><title>2026-07-13 · nível 2</title></rect>
     <rect x="108" y="140" width="11" height="11" rx="2.5" fill="#191126"><title>2026-07-14 · nível 0</title></rect>
     <rect x="108" y="154" width="11" height="11" rx="2.5" fill="#191126"><title>2026-07-15 · nível 0</title></rect>
     <rect x="108" y="168" width="11" height="11" rx="2.5" fill="#191126"><title>2026-07-16 · nível 0</title></rect>
@@ -119,8 +119,8 @@
     <rect x="178" y="196" width="11" height="11" rx="2.5" fill="#191126"><title>2026-08-22 · nível 0</title></rect>
     <rect x="192" y="112" width="11" height="11" rx="2.5" fill="#191126"><title>2026-08-23 · nível 0</title></rect>
     <rect x="192" y="126" width="11" height="11" rx="2.5" fill="#191126"><title>2026-08-24 · nível 0</title></rect>
-    <rect x="192" y="140" width="11" height="11" rx="2.5" fill="#32105C"><title>2026-08-25 · nível 1</title></rect>
-    <rect x="192" y="154" width="11" height="11" rx="2.5" fill="#32105C"><title>2026-08-26 · nível 1</title></rect>
+    <rect x="192" y="140" width="11" height="11" rx="2.5" fill="#6D28D9"><title>2026-08-25 · nível 2</title></rect>
+    <rect x="192" y="154" width="11" height="11" rx="2.5" fill="#6D28D9"><title>2026-08-26 · nível 2</title></rect>
     <rect x="192" y="168" width="11" height="11" rx="2.5" fill="#191126"><title>2026-08-27 · nível 0</title></rect>
     <rect x="192" y="182" width="11" height="11" rx="2.5" fill="#191126"><title>2026-08-28 · nível 0</title></rect>
     <rect x="192" y="196" width="11" height="11" rx="2.5" fill="#191126"><title>2026-08-29 · nível 0</title></rect>
@@ -132,7 +132,7 @@
     <rect x="206" y="182" width="11" height="11" rx="2.5" fill="#191126"><title>2026-09-04 · nível 0</title></rect>
     <rect x="206" y="196" width="11" height="11" rx="2.5" fill="#191126"><title>2026-09-05 · nível 0</title></rect>
     <rect x="220" y="112" width="11" height="11" rx="2.5" fill="#191126"><title>2026-09-06 · nível 0</title></rect>
-    <rect x="220" y="126" width="11" height="11" rx="2.5" fill="#32105C"><title>2026-09-07 · nível 1</title></rect>
+    <rect x="220" y="126" width="11" height="11" rx="2.5" fill="#6D28D9"><title>2026-09-07 · nível 2</title></rect>
     <rect x="220" y="140" width="11" height="11" rx="2.5" fill="#191126"><title>2026-09-08 · nível 0</title></rect>
     <rect x="220" y="154" width="11" height="11" rx="2.5" fill="#191126"><title>2026-09-09 · nível 0</title></rect>
     <rect x="220" y="168" width="11" height="11" rx="2.5" fill="#191126"><title>2026-09-10 · nível 0</title></rect>
@@ -156,11 +156,11 @@
     <rect x="262" y="126" width="11" height="11" rx="2.5" fill="#191126"><title>2026-09-28 · nível 0</title></rect>
     <rect x="262" y="140" width="11" height="11" rx="2.5" fill="#191126"><title>2026-09-29 · nível 0</title></rect>
     <rect x="262" y="154" width="11" height="11" rx="2.5" fill="#191126"><title>2026-09-30 · nível 0</title></rect>
-    <rect x="262" y="168" width="11" height="11" rx="2.5" fill="#32105C"><title>2026-10-01 · nível 1</title></rect>
+    <rect x="262" y="168" width="11" height="11" rx="2.5" fill="#6D28D9"><title>2026-10-01 · nível 2</title></rect>
     <rect x="262" y="182" width="11" height="11" rx="2.5" fill="#32105C"><title>2026-10-02 · nível 1</title></rect>
     <rect x="262" y="196" width="11" height="11" rx="2.5" fill="#191126"><title>2026-10-03 · nível 0</title></rect>
     <rect x="276" y="112" width="11" height="11" rx="2.5" fill="#191126"><title>2026-10-04 · nível 0</title></rect>
-    <rect x="276" y="126" width="11" height="11" rx="2.5" fill="#32105C"><title>2026-10-05 · nível 1</title></rect>
+    <rect x="276" y="126" width="11" height="11" rx="2.5" fill="#6D28D9"><title>2026-10-05 · nível 2</title></rect>
     <rect x="276" y="140" width="11" height="11" rx="2.5" fill="#191126"><title>2026-10-06 · nível 0</title></rect>
     <rect x="276" y="154" width="11" height="11" rx="2.5" fill="#191126"><title>2026-10-07 · nível 0</title></rect>
     <rect x="276" y="168" width="11" height="11" rx="2.5" fill="#32105C"><title>2026-10-08 · nível 1</title></rect>
@@ -168,7 +168,7 @@
     <rect x="276" y="196" width="11" height="11" rx="2.5" fill="#191126"><title>2026-10-10 · nível 0</title></rect>
     <rect x="290" y="112" width="11" height="11" rx="2.5" fill="#191126"><title>2026-10-11 · nível 0</title></rect>
     <rect x="290" y="126" width="11" height="11" rx="2.5" fill="#191126"><title>2026-10-12 · nível 0</title></rect>
-    <rect x="290" y="140" width="11" height="11" rx="2.5" fill="#32105C"><title>2026-10-13 · nível 1</title></rect>
+    <rect x="290" y="140" width="11" height="11" rx="2.5" fill="#6D28D9"><title>2026-10-13 · nível 2</title></rect>
     <rect x="290" y="154" width="11" height="11" rx="2.5" fill="#32105C"><title>2026-10-14 · nível 1</title></rect>
     <rect x="290" y="168" width="11" height="11" rx="2.5" fill="#191126"><title>2026-10-15 · nível 0</title></rect>
     <rect x="290" y="182" width="11" height="11" rx="2.5" fill="#191126"><title>2026-10-16 · nível 0</title></rect>
@@ -198,7 +198,7 @@
     <rect x="346" y="126" width="11" height="11" rx="2.5" fill="#191126"><title>2026-11-09 · nível 0</title></rect>
     <rect x="346" y="140" width="11" height="11" rx="2.5" fill="#191126"><title>2026-11-10 · nível 0</title></rect>
     <rect x="346" y="154" width="11" height="11" rx="2.5" fill="#191126"><title>2026-11-11 · nível 0</title></rect>
-    <rect x="346" y="168" width="11" height="11" rx="2.5" fill="#32105C"><title>2026-11-12 · nível 1</title></rect>
+    <rect x="346" y="168" width="11" height="11" rx="2.5" fill="#6D28D9"><title>2026-11-12 · nível 2</title></rect>
     <rect x="346" y="182" width="11" height="11" rx="2.5" fill="#191126"><title>2026-11-13 · nível 0</title></rect>
     <rect x="346" y="196" width="11" height="11" rx="2.5" fill="#191126"><title>2026-11-14 · nível 0</title></rect>
     <rect x="360" y="112" width="11" height="11" rx="2.5" fill="#191126"><title>2026-11-15 · nível 0</title></rect>
@@ -216,7 +216,7 @@
     <rect x="374" y="182" width="11" height="11" rx="2.5" fill="#191126"><title>2026-11-27 · nível 0</title></rect>
     <rect x="374" y="196" width="11" height="11" rx="2.5" fill="#191126"><title>2026-11-28 · nível 0</title></rect>
     <rect x="388" y="112" width="11" height="11" rx="2.5" fill="#32105C"><title>2026-11-29 · nível 1</title></rect>
-    <rect x="388" y="126" width="11" height="11" rx="2.5" fill="#6D28D9"><title>2026-11-30 · nível 2</title></rect>
+    <rect x="388" y="126" width="11" height="11" rx="2.5" fill="#C69AFF" stroke="#A855F7" stroke-opacity="0.45" stroke-width="0.6"><title>2026-11-30 · nível 4</title></rect>
     <rect x="388" y="140" width="11" height="11" rx="2.5" fill="#191126"><title>2026-12-01 · nível 0</title></rect>
     <rect x="388" y="154" width="11" height="11" rx="2.5" fill="#C69AFF" stroke="#A855F7" stroke-opacity="0.45" stroke-width="0.6"><title>2026-12-02 · nível 4</title></rect>
   </g>
