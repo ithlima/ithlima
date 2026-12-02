@@ -1,95 +1,137 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:06B6D4&height=180&section=header&text=Íthalo%20Almeida&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Computer%20Science&descAlignY=58&descSize=16" width="100%" />
+# Íthalo Lima
 
-### Desenvolvedor de Software
+### Software Developer | Computer Science Student
 
-Estudante de Ciência da Computação no IFCE.
-
-Explorando tecnologias, desenvolvendo projetos
-e transformando ideias em soluções.
+Desenvolvendo aplicações, explorando tecnologias
+e transformando ideias em soluções reais.
 
 <br/>
 
 <a href="https://github.com/ithlima">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
 
 ---
 
-## Sobre mim
+## About me
 
-- 🎓 Graduando em Ciência da Computação no IFCE.
-- 💻 Interessado em desenvolvimento de software e tecnologia.
-- 🚀 Desenvolvendo aplicações web, APIs e projetos acadêmicos.
-- 🧠 Sempre buscando aprender novas ferramentas e melhorar minhas habilidades.
-- 🛠️ Gosto de transformar ideias em projetos funcionais.
+🎓 Computer Science student at IFCE.
+
+💻 Interested in software development, web applications and technology.
+
+🚀 Building projects that combine backend, frontend and database solutions.
+
+🧠 Always learning, experimenting and improving my skills.
 
 ---
 
-## Tecnologias e ferramentas
+## Tech stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,html,css,js,mysql,git,github,docker,vscode,idea&theme=dark" />
+<kbd>Java</kbd>
+<kbd>Spring Boot</kbd>
+<kbd>JavaScript</kbd>
+<kbd>TypeScript</kbd>
+<kbd>React</kbd>
+<kbd>Next.js</kbd>
+<kbd>HTML</kbd>
+<kbd>CSS</kbd>
+<kbd>MySQL</kbd>
+<kbd>MariaDB</kbd>
+<kbd>Docker</kbd>
+<kbd>Git</kbd>
 
 </div>
 
 ---
 
-## Projetos
+## Featured projects
+
+### 01 — Gestão de Finanças Pessoais
+
+Full-stack personal finance management system.
+
+A complete application for managing financial accounts,
+transactions, payment commitments and financial reports.
+
+- Planned vs. realized financial data
+- DRE with planned, realized and comparative views
+- Account balances, transfers and transaction reversals
+- REST API integrated with a modern web frontend
+
+**Stack:** Java, Spring Boot, MariaDB, Next.js, React, TypeScript
+
+<a href="https://github.com/ithlima/bd-gestao-financas-pessoais">
+  <img src="https://img.shields.io/badge/Repository-View%20project-6366F1?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 <div align="center">
+  <img
+    src="https://raw.githubusercontent.com/ithlima/bd-gestao-financas-pessoais/main/frontend/public/03-painel.png"
+    width="100%"
+    alt="Personal finance dashboard"
+  />
+</div>
+
+---
+
+### 02 — EventIF
+
+Academic Event Management System.
+
+A server-rendered web application for organizing academic
+events, activities, registrations and attendance.
+
+- Event and activity management
+- Participant registration and attendance tracking
+- Waiting list with automatic promotion
+- Printable PDF certificates
+- Role-based access control
+
+**Stack:** Java 21, Spring Boot, Thymeleaf, Bootstrap, MySQL
+
+<a href="https://github.com/ithlima/EventIF">
+  <img src="https://img.shields.io/badge/Repository-View%20project-6366F1?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+---
+
+### 03 — Biblioteca API
+
+Online Library Management API for MEJ.
+
+A REST API designed to manage a library catalog
+and the book lending process.
+
+- Book catalog and category management
+- Loan requests, renewals and returns
+- User authentication with JWT
+- Email verification and password recovery
+- Loan penalties and access control
+
+**Stack:** Java 21, Spring Boot, MySQL, Flyway, JWT
 
 <a href="https://github.com/ithlima/biblioteca-api">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ithlima&repo=biblioteca-api&theme=tokyonight&hide_border=true" />
+  <img src="https://img.shields.io/badge/Repository-View%20project-6366F1?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-
-<a href="https://github.com/ithlima/bikcraft">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ithlima&repo=bikcraft&theme=tokyonight&hide_border=true" />
-</a>
-
-</div>
-
-### EventIF
-
-Sistema de Gestão de Eventos Acadêmicos.
-
-Aplicação desenvolvida para organizar e gerenciar eventos acadêmicos, com foco em facilitar a experiência de organizadores e participantes.
-
-### RAMA
-
-Rede de Apoio à Mulheres Atípicas.
-
-Projeto informativo desenvolvido para divulgar informações, iniciativas e canais de apoio.
 
 ---
 
-## GitHub Analytics
+## Interests
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ithlima&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ithlima&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=ithlima&theme=tokyonight&hide_border=true" />
-
-</div>
+Software Engineering · Web Development · APIs · Databases
+· System Design · Application Security
 
 ---
 
 <div align="center">
 
-### Obrigado por visitar meu perfil!
-
-*Code, learn, build and repeat.*
+*Build. Learn. Improve. Repeat.*
 
 </div>
