@@ -27,47 +27,47 @@
   <!-- Stacked progress bar -->
   <rect x="22" y="54" width="396" height="10" rx="5" fill="#191126"/>
   <g clip-path="url(#langBarClip)">
-    <rect x="22.00" y="54" width="149.87" height="10" fill="#8B35E8"><title>Java: 37.4%</title></rect>
-    <rect x="171.87" y="54" width="136.50" height="10" fill="#A855F7"><title>HTML: 34.1%</title></rect>
-    <rect x="308.37" y="54" width="56.08" height="10" fill="#C69AFF"><title>TypeScript: 14.0%</title></rect>
-    <rect x="364.45" y="54" width="27.75" height="10" fill="#7C3AED"><title>CSS: 6.9%</title></rect>
-    <rect x="392.20" y="54" width="13.39" height="10" fill="#9333EA"><title>Python: 3.3%</title></rect>
-    <rect x="405.59" y="54" width="12.41" height="10" fill="#581C87"><title>JavaScript: 3.1%</title></rect>
+    <rect x="22.00" y="54" width="150.79" height="10" fill="#8B35E8"><title>Java: 37.7%</title></rect>
+    <rect x="172.79" y="54" width="135.09" height="10" fill="#A855F7"><title>HTML: 33.7%</title></rect>
+    <rect x="307.88" y="54" width="57.12" height="10" fill="#C69AFF"><title>TypeScript: 14.3%</title></rect>
+    <rect x="365.00" y="54" width="27.47" height="10" fill="#7C3AED"><title>CSS: 6.9%</title></rect>
+    <rect x="392.47" y="54" width="13.25" height="10" fill="#9333EA"><title>Python: 3.3%</title></rect>
+    <rect x="405.72" y="54" width="12.28" height="10" fill="#581C87"><title>JavaScript: 3.1%</title></rect>
   </g>
 
   <!-- Breakdown list -->
   <circle cx="27" cy="84" r="4.5" fill="#8B35E8"/>
   <text x="40" y="87.5" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Java</text>
   <rect x="152" y="80" width="212" height="8" rx="4" fill="#191126"/>
-  <rect x="152" y="80" width="79.37" height="8" rx="4" fill="#8B35E8"/>
-  <text x="418" y="87.5" text-anchor="end" fill="#C69AFF" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11">37.4%</text>
+  <rect x="152" y="80" width="79.86" height="8" rx="4" fill="#8B35E8"/>
+  <text x="418" y="87.5" text-anchor="end" fill="#C69AFF" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11">37.7%</text>
   <circle cx="27" cy="106" r="4.5" fill="#A855F7"/>
   <text x="40" y="109.5" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">HTML</text>
   <rect x="152" y="102" width="212" height="8" rx="4" fill="#191126"/>
-  <rect x="152" y="102" width="72.28" height="8" rx="4" fill="#A855F7"/>
-  <text x="418" y="109.5" text-anchor="end" fill="#C69AFF" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11">34.1%</text>
+  <rect x="152" y="102" width="71.54" height="8" rx="4" fill="#A855F7"/>
+  <text x="418" y="109.5" text-anchor="end" fill="#C69AFF" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11">33.7%</text>
   <circle cx="27" cy="128" r="4.5" fill="#C69AFF"/>
   <text x="40" y="131.5" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">TypeScript</text>
   <rect x="152" y="124" width="212" height="8" rx="4" fill="#191126"/>
-  <rect x="152" y="124" width="29.70" height="8" rx="4" fill="#C69AFF"/>
-  <text x="418" y="131.5" text-anchor="end" fill="#C69AFF" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11">14.0%</text>
+  <rect x="152" y="124" width="30.25" height="8" rx="4" fill="#C69AFF"/>
+  <text x="418" y="131.5" text-anchor="end" fill="#C69AFF" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11">14.3%</text>
   <circle cx="27" cy="150" r="4.5" fill="#7C3AED"/>
   <text x="40" y="153.5" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">CSS</text>
   <rect x="152" y="146" width="212" height="8" rx="4" fill="#191126"/>
-  <rect x="152" y="146" width="14.70" height="8" rx="4" fill="#7C3AED"/>
+  <rect x="152" y="146" width="14.55" height="8" rx="4" fill="#7C3AED"/>
   <text x="418" y="153.5" text-anchor="end" fill="#C69AFF" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11">6.9%</text>
   <circle cx="27" cy="172" r="4.5" fill="#9333EA"/>
   <text x="40" y="175.5" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Python</text>
   <rect x="152" y="168" width="212" height="8" rx="4" fill="#191126"/>
-  <rect x="152" y="168" width="7.09" height="8" rx="4" fill="#9333EA"/>
+  <rect x="152" y="168" width="7.02" height="8" rx="4" fill="#9333EA"/>
   <text x="418" y="175.5" text-anchor="end" fill="#C69AFF" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11">3.3%</text>
   <circle cx="27" cy="194" r="4.5" fill="#581C87"/>
   <text x="40" y="197.5" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">JavaScript</text>
   <rect x="152" y="190" width="212" height="8" rx="4" fill="#191126"/>
-  <rect x="152" y="190" width="6.57" height="8" rx="4" fill="#581C87"/>
+  <rect x="152" y="190" width="6.50" height="8" rx="4" fill="#581C87"/>
   <text x="418" y="197.5" text-anchor="end" fill="#C69AFF" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11">3.1%</text>
 
   <!-- Footer -->
   <text x="22" y="215" fill="#C69AFF" fill-opacity="0.75" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">Repositórios públicos próprios (sem forks)</text>
-  <text x="418" y="215" text-anchor="end" fill="#C69AFF" fill-opacity="0.75" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9.5">Atualizado em 02/12/2026</text>
+  <text x="418" y="215" text-anchor="end" fill="#C69AFF" fill-opacity="0.75" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9.5">Atualizado em 04/12/2026</text>
 </svg>
