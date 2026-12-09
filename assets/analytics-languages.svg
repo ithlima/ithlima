@@ -69,5 +69,5 @@
 
   <!-- Footer -->
   <text x="22" y="215" fill="#C69AFF" fill-opacity="0.75" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">Repositórios públicos próprios (sem forks)</text>
-  <text x="418" y="215" text-anchor="end" fill="#C69AFF" fill-opacity="0.75" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9.5">Atualizado em 08/12/2026</text>
+  <text x="418" y="215" text-anchor="end" fill="#C69AFF" fill-opacity="0.75" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9.5">Atualizado em 09/12/2026</text>
 </svg>
