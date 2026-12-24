@@ -23,7 +23,7 @@
 
   <!-- KPI Cards -->
   <rect x="22" y="46" width="126" height="48" rx="10" fill="#171024" stroke="#32105C" stroke-width="1"/>
-  <text x="34" y="69" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">158</text>
+  <text x="34" y="69" fill="#F3E8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">162</text>
   <text x="34" y="84" fill="#C69AFF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Helvetica, Arial, sans-serif" font-size="10.5">Contribuições (12m)</text>
 
   <rect x="157" y="46" width="126" height="48" rx="10" fill="#171024" stroke="#32105C" stroke-width="1"/>
@@ -218,7 +218,8 @@
     <rect x="388" y="112" width="11" height="11" rx="2.5" fill="#191126"><title>2026-12-20 · nível 0</title></rect>
     <rect x="388" y="126" width="11" height="11" rx="2.5" fill="#C69AFF" stroke="#A855F7" stroke-opacity="0.45" stroke-width="0.6"><title>2026-12-21 · nível 4</title></rect>
     <rect x="388" y="140" width="11" height="11" rx="2.5" fill="#32105C"><title>2026-12-22 · nível 1</title></rect>
-    <rect x="388" y="154" width="11" height="11" rx="2.5" fill="#191126"><title>2026-12-23 · nível 0</title></rect>
+    <rect x="388" y="154" width="11" height="11" rx="2.5" fill="#32105C"><title>2026-12-23 · nível 1</title></rect>
+    <rect x="388" y="168" width="11" height="11" rx="2.5" fill="#191126"><title>2026-12-24 · nível 0</title></rect>
   </g>
 
   <!-- Footer legend -->
